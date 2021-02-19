@@ -1,2 +1,2 @@
-Para Geolocalização - Utilizamos o próprio geolocation do Vue e quasar
-Para Maps - utilizamos a biblioteca leaflet (npm install leaflet vue2-leaflet --save) 
+<p>Para Geolocalização - Utilizamos o próprio geolocation do Vue e quasar</p>
+<p>Para Maps - utilizamos a biblioteca leaflet - https://vue2-leaflet.netlify.app/quickstart/#cdn</p>
